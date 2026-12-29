@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Caption lint",
+    "description": "Adds the read-only caption_lint tool for dsh-motion video projects. It checks captions.display.json against narration.json for overlapping cards, cards that flicker (shorter than minMs) or linger (longer than maxSec), over-dense text (more than maxChars characters), orphaned connective or very short fragments, and narration lines whose captions drop or alter the spoken text. Pass a project directory and optional thresholds; it returns a JSON report with passed, issues and warnings, and warns about gaps tighter than gapMs. No files are modified."
+  }
+}
