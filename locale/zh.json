@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "字幕质检",
+    "description": "增加只读的 caption_lint 工具，用于检查 dsh-motion 视频项目的字幕：对照 captions.display.json 与 narration.json，找出时间重叠、停留过短（低于 minMs，闪烁）、停留过久（超过 maxSec）、单条字数过密（超过 maxChars）、孤悬连词或过短片段，以及旁白字幕漏字或改字；相邻字幕间隙小于 gapMs 时给出提醒。传入项目目录和可选阈值，返回包含 passed、issues 与 warnings 的 JSON 报告，不修改任何文件。"
+  }
+}
