@@ -1,6 +1,6 @@
 {
   "name": "dsh-caption-lint",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Caption timing and readability preflight for dsh-motion video projects: compares captions.display.json against narration.json for overlaps, flickering or lingering cards, over-dense text, orphaned connective fragments, and dropped or altered narration text. Adds the read-only caption_lint tool.",
   "type": "module",
   "license": "MIT",
@@ -27,7 +27,7 @@
     "LICENSE"
   ],
   "engines": {
-    "dsh": "^0.3.0-rc.5"
+    "dsh": "^0.4.0-rc.1"
   },
   "repository": {
     "type": "git",
